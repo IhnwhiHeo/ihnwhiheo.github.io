@@ -84,6 +84,35 @@ gtag('js', new Date());
 gtag('config', 'G-FHK2YX1CJQ', { 'anonymize_ip': true});
 </script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles_navy.css">
 <meta property="og:title" content="Publications">
@@ -169,8 +198,9 @@ gtag('config', 'G-FHK2YX1CJQ', { 'anonymize_ip': true});
 <p>This page provides a list of peer-reviewed journal articles and manuscripts under review in both methodological and applied journals. For potential collaborations or to discuss research ideas, please reach out to me via <a href="mailto:ihnwhi.heo@gmail.com">email</a>.</p>
 <section id="under-review" class="level2">
 <h2 class="anchored" data-anchor-id="under-review">Under Review</h2>
+<!-- - Pfadt, J. M., Bartoš, F., Godmann, H. R., Waaijers, M., Groot, L., **Heo, I.**, Mensink, L., Nak, J., de Ruiter, J. P., Sarafoglou, A., Siepe, B., Akrong, E., Arena, G., Aust, F., van den Bergh, D., Brenner, W., Doekemeijer, R., Donzallaz, M. C., van Doorn, J., Echevarria, N. O., Finnemann, A., Geller, G., Hato, T., Koskinen, E., Krijgsman, B., Kulbe, L., Lüken, M., Marsman, M., Ott, V. L., Pawel, S., Piestrak, O., de Ron, J., Sekulovski, N., Serry, M., Stefanów, A., Stevenson, N., Sadowski, B., Sopuch, M., Vasileiou, A., Visser, I., Völler, M., Wiechert, S., de Wit, K., Wuth, J., & Wagenmakers, E.-J. (revise \& resubmit). The prevalence of Bayesian inference, preregistration, and open data in psychology, 2004--2024. *PsyArXiv*. [https://doi.org/10.31234/osf.io/ck3js_v3](https://doi.org/10.31234/osf.io/ck3js_v3) -->
 <ul>
-<li><p>Pfadt, J. M., Bartoš, F., Godmann, H. R., Waaijers, M., Groot, L., <strong>Heo, I.</strong>, Mensink, L., Nak, J., de Ruiter, J. P., Sarafoglou, A., Siepe, B., Akrong, E., Arena, G., Aust, F., van den Bergh, D., Brenner, W., Doekemeijer, R., Donzallaz, M. C., van Doorn, J., Echevarria, N. O., Finnemann, A., Geller, G., Hato, T., Koskinen, E., Krijgsman, B., Kulbe, L., Lüken, M., Marsman, M., Ott, V. L., Pawel, S., Piestrak, O., de Ron, J., Sekulovski, N., Serry, M., Stefanów, A., Stevenson, N., Sadowski, B., Sopuch, M., Vasileiou, A., Visser, I., Völler, M., Wiechert, S., de Wit, K., Wuth, J., &amp; Wagenmakers, E.-J. (revise &amp; resubmit). The prevalence of Bayesian inference, preregistration, and open data in psychology, 2004–2024. <em>PsyArXiv</em>. <a href="https://doi.org/10.31234/osf.io/ck3js_v3">https://doi.org/10.31234/osf.io/ck3js_v3</a></p></li>
+<li><p>Pfadt, J. M., Bartoš, F., Godmann, H. R., Waaijers, M., Groot, L., <strong>Heo, I.</strong>, Mensink, L., Nak, J., de Ruiter, J. P., Sarafoglou, A., Siepe, B., Akrong, E., Arena, G., Aust, F., van den Bergh, D., Brenner, W., Doekemeijer, R., Donzallaz, M. C., van Doorn, J., <span class="math inline">\(\dots\)</span> Wagenmakers, E.-J. (revise &amp; resubmit). The prevalence of Bayesian inference, preregistration, and open data in psychology, 2004–2024. <em>PsyArXiv</em>. <a href="https://doi.org/10.31234/osf.io/ck3js_v3">https://doi.org/10.31234/osf.io/ck3js_v3</a> –&gt;</p></li>
 <li><p>Peña, M., <strong>Heo, I.</strong>, Depaoli, S., &amp; Zawadzki, M. J. (revise &amp; resubmit). Willingness is key: Screening-level predictors of enrollment in an app-based mindfulness trial using a Bayesian model-averaged logistic regression approach.</p></li>
 </ul>
 </section>
