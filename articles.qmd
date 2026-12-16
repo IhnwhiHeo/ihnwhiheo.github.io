@@ -15,6 +15,8 @@ This page provides a list of peer-reviewed journal articles and manuscripts unde
 ## 2027
 
 - Jia, F., **Heo, I.**, Depaoli, S., \& Li, Y. (in press). Latent mediation analysis with missing data: A comparison of Bayesian and frequentist approaches. *Behavior Research Methods*.
+  - PDF forthcoming
+  - [OSF](https://osf.io/r2f6z/)
 
 ## 2026
 
