@@ -1,0 +1,54 @@
+---
+title: "Bayesian Statistics Lab"
+---
+
+With its unique strengths, Bayesian statistics has become [increasingly prevalent in psychological research and is poised to grow further](https://doi.org/10.31234/osf.io/ck3js_v3). At the forefront of Bayesian innovation, we develop, evaluate, and apply cutting-edge Bayesian methods for complex social and behavioral data. Students who work with me use the Bayesian framework as a research engine to address a wide range of methodological issues. Are you interested in working with me or joining the lab? This page describes opportunities for prospective students to gain experience and start their research careers at the University of Oklahoma.
+
+## Doctoral Students
+
+I am always looking for outstanding students to pursue a Ph.D. in Quantitative Psychology and work with me, unless otherwise noted on this page. I am particularly open to applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. As an advisor, I will train doctoral students to develop their own research programs and prepare for their desired careers.
+
+Prospective students are encouraged to contact me by [email](mailto:iheo@ou.edu) with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This initial contact is not part of the formal admissions process, but it is an opportunity for us to get to know each other. I may not respond to emails that appear to be AI-generated or that claim a fit with my work that is not evident from the interests described. General application requirements and deadlines are available on the [department's graduate program page](https://www.ou.edu/cas/psychology/academics/graduate).
+
+## Undergraduate RA
+
+I always welcome curious and highly motivated undergraduate students who are interested in working as research assistants (RAs) and gaining research experience. RAs receive structured and individualized mentorship and develop skills in data analysis, programming, and advanced statistical modeling. Those who show strong commitment may have opportunities to present at conferences and contribute to further scholarly work. Priority will be given to students who meet the following criteria.
+
+- Intent to pursue a Ph.D. in Psychology
+  - Preference will be given to students planning to apply to Ph.D. programs in Quantitative Psychology, Quantitative Methods, or related fields.
+  - Students planning to pursue other areas of psychology will also be considered, although projects in the lab are mostly data-intensive.
+- Coursework in methods and statistics
+  - Students should have completed at least two of the following or equivalent courses, preferably with grades of A: PSY 2003 Understanding Statistics, PSY 3003 Advanced Undergraduate Statistics, and PSY 3114 Research Methods.
+  - Upper-level coursework, such as PSY 4023 Measurement in Psychology and PSY 4920 Applied Bayesian Data Analysis, is strongly recommended but not required.
+  - Having taken [one of my courses](teaching.qmd) is a plus.
+
+Interested undergraduate students should contact me by [email](mailto:iheo@ou.edu) with the following materials.
+
+- Your CV
+- A one-page, single-spaced statement describing your motivation, your plans for Ph.D. study (which programs and when you plan to apply), your coursework in methods and statistics (including the instructors' names), and any relevant experience
+- An unofficial transcript
+- A writing sample (optional but encouraged)
+
+<!--
+## Mentoring
+
+Add mentoring approach here.
+
+## People
+
+### Principal Investigator
+
+- Ihnwhi Heo, Ph.D.
+
+### Graduate Students
+
+- Name (Program, Year)
+
+### Undergraduate Research Assistants
+
+- Name
+
+### Alumni
+
+- Name (Year, Next Position)
+-->

@@ -30,7 +30,7 @@ I am an Assistant Professor of Quantitative Psychology at the University of Okla
 
 My overarching research goal is to advance flexible modeling approaches for complex social and behavioral data. I specialize in Bayesian statistics, latent variable modeling, and methods for missing and longitudinal data. More recently, my research has expanded to emerging data types and the integration of artificial intelligence into quantitative methodology. To this end, I develop and evaluate innovative statistical methods with applications across diverse research contexts. More details can be found in the [Program of Research](#program-of-research).
 
-A complete list of my peer-reviewed publications can be found on the [Publications](articles.qmd) page. For additional information about my academic background and professional activities, please see my [curriculum vitae](Ihnwhi_Heo_CV_Current.pdf).
+A complete list of my peer-reviewed publications can be found on the [Publications](articles.qmd) page. For additional information about my academic background and professional activities, please see my [curriculum vitae](Ihnwhi_Heo_CV_Current.pdf). Prospective doctoral students and undergraduate research assistants can find more information on the [Lab](lab.qmd) page.
 
 <!-- As of October 2026, I have published 14 peer-reviewed journal articles, including 9 as first author, in top-tier methodological and applied journals. -->
 

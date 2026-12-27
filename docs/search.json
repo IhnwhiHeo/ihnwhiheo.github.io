@@ -67,7 +67,7 @@
     "href": "index.html",
     "title": "Ihnwhi Heo, Ph.D.",
     "section": "",
-    "text": "Bio\nI am an Assistant Professor of Quantitative Psychology at the University of Oklahoma. I am also a Faculty Affiliate with the Data Institute for Societal Challenges (DISC), the Institute for Community and Society Transformation (ICAST), the TSET Health Promotion Research Center (HPRC), and the Center for the Study of Emerging Technologies (CSET). I completed a Ph.D. in Quantitative Methods, Measurement, and Statistics at the University of California, Merced in 2026, an M.Sc. in Methodology and Statistics (Cum Laude) at Utrecht University in 2021, and a B.A. in Psychology (Highest Honors) at Sungkyunkwan University in 2019.\nMy overarching research goal is to advance flexible modeling approaches for complex social and behavioral data. I specialize in Bayesian statistics, latent variable modeling, and methods for missing and longitudinal data. More recently, my research has expanded to emerging data types and the integration of artificial intelligence into quantitative methodology. To this end, I develop and evaluate innovative statistical methods with applications across diverse research contexts. More details can be found in the Program of Research.\nA complete list of my peer-reviewed publications can be found on the Publications page. For additional information about my academic background and professional activities, please see my curriculum vitae.\n\n\n\nProgram of Research\nMy program of research is organized around three interconnected lines of inquiry.\n\n(1) Bayesian Latent Variable Modeling\nI advance Bayesian methodology for latent variable models, including structural equation models, latent mediation models, growth curve models, and mixture models. My research develops and evaluates Bayesian methods for estimation, model evaluation, regularization, model averaging, and prior specification to improve the flexibility, robustness, and interpretability of latent variable modeling. Current work extends these methods to increasingly complex latent variable models and explores the integration of artificial intelligence into Bayesian methodology.\n\n\n(2) Bayesian Approaches to Complex Data\nI develop and evaluate Bayesian methods for analyzing complex social and behavioral data. To date, this work has primarily focused on missing and longitudinal data, including Bayesian estimation and model fit evaluation for longitudinal attrition and Bayesian nonparametric multiple imputation in the presence of population heterogeneity. My research is expanding to emerging data types, including social network, intensive longitudinal, and text data, with work on Bayesian model averaging for exponential random graph models as one example.\n\n\n(3) Interdisciplinary Methodological Research\nI collaborate with researchers across disciplines to translate methodological innovations into practice, develop novel applications, and identify new methodological questions arising from real-world research problems. This work includes making Bayesian methods more accessible to broader research communities through tutorial articles and software development, and applying Bayesian methods to research in the health and medical sciences. Beyond my work in Bayesian methodology, my interdisciplinary collaborations span educational measurement, psychometrics, machine learning, and deep learning."
+    "text": "Bio\nI am an Assistant Professor of Quantitative Psychology at the University of Oklahoma. I am also a Faculty Affiliate with the Data Institute for Societal Challenges (DISC), the Institute for Community and Society Transformation (ICAST), the TSET Health Promotion Research Center (HPRC), and the Center for the Study of Emerging Technologies (CSET). I completed a Ph.D. in Quantitative Methods, Measurement, and Statistics at the University of California, Merced in 2026, an M.Sc. in Methodology and Statistics (Cum Laude) at Utrecht University in 2021, and a B.A. in Psychology (Highest Honors) at Sungkyunkwan University in 2019.\nMy overarching research goal is to advance flexible modeling approaches for complex social and behavioral data. I specialize in Bayesian statistics, latent variable modeling, and methods for missing and longitudinal data. More recently, my research has expanded to emerging data types and the integration of artificial intelligence into quantitative methodology. To this end, I develop and evaluate innovative statistical methods with applications across diverse research contexts. More details can be found in the Program of Research.\nA complete list of my peer-reviewed publications can be found on the Publications page. For additional information about my academic background and professional activities, please see my curriculum vitae. Prospective doctoral students and undergraduate research assistants can find more information on the Lab page.\n\n\n\nProgram of Research\nMy program of research is organized around three interconnected lines of inquiry.\n\n(1) Bayesian Latent Variable Modeling\nI advance Bayesian methodology for latent variable models, including structural equation models, latent mediation models, growth curve models, and mixture models. My research develops and evaluates Bayesian methods for estimation, model evaluation, regularization, model averaging, and prior specification to improve the flexibility, robustness, and interpretability of latent variable modeling. Current work extends these methods to increasingly complex latent variable models and explores the integration of artificial intelligence into Bayesian methodology.\n\n\n(2) Bayesian Approaches to Complex Data\nI develop and evaluate Bayesian methods for analyzing complex social and behavioral data. To date, this work has primarily focused on missing and longitudinal data, including Bayesian estimation and model fit evaluation for longitudinal attrition and Bayesian nonparametric multiple imputation in the presence of population heterogeneity. My research is expanding to emerging data types, including social network, intensive longitudinal, and text data, with work on Bayesian model averaging for exponential random graph models as one example.\n\n\n(3) Interdisciplinary Methodological Research\nI collaborate with researchers across disciplines to translate methodological innovations into practice, develop novel applications, and identify new methodological questions arising from real-world research problems. This work includes making Bayesian methods more accessible to broader research communities through tutorial articles and software development, and applying Bayesian methods to research in the health and medical sciences. Beyond my work in Bayesian methodology, my interdisciplinary collaborations span educational measurement, psychometrics, machine learning, and deep learning."
   },
   {
     "objectID": "articles.html#section-4",
@@ -75,5 +75,103 @@
     "title": "Publications",
     "section": "2023",
     "text": "2023\n\nDepaoli, S., Jia, F., & Heo, I. (2023). Detecting model misspecification in Bayesian piecewise growth models. Structural Equation Modeling: A Multidisciplinary Journal, 30(4), 574–591. https://doi.org/10.1080/10705511.2022.2144865\n\nPDF\nOSF\n\nHeo, I., Jia, F., & Depaoli, S. (2023). Book review of Longitudinal structural equation modeling with Mplus: A latent state-trait perspective by Geiser. Psychometrika, 88(2), 733–737. https://doi.org/10.1007/s11336-022-09897-z\n\nPDF\n\nLiu, R., Heo, I., Liu, H., Shi, D., & Jiang, Z. (2023). Applying negative binomial distribution in diagnostic classification models for analyzing count data. Applied Psychological Measurement, 47(1), 64–75. https://www.doi.org/10.1177/01466216221124604\n\nPDF\nCode"
+  },
+  {
+    "objectID": "lab.html",
+    "href": "lab.html",
+    "title": "Bayesian Statistics Lab",
+    "section": "",
+    "text": "With its unique strengths, Bayesian statistics has become increasingly prevalent in psychological research and is poised to grow further. At the forefront of Bayesian innovation, we develop, evaluate, and apply cutting-edge Bayesian methods for complex social and behavioral data. Students who work with me use the Bayesian framework as a research engine to address a wide range of methodological issues. Are you interested in working with me or joining the lab? This page describes opportunities for prospective students to gain experience and start their research careers at the University of Oklahoma."
+  },
+  {
+    "objectID": "lab.html#about-the-lab",
+    "href": "lab.html#about-the-lab",
+    "title": "Bayesian Statistics Lab",
+    "section": "About the Lab",
+    "text": "About the Lab\nWe develop, evaluate, and apply innovative Bayesian methods for complex social and behavioral data. latent variable modeling, missing data, and longitudinal data, and is expanding to emerging data types and the integration of artificial intelligence into quantitative methodology. We also collaborate with researchers across disciplines to bring these methods into practice. More details can be found in the Program of Research."
+  },
+  {
+    "objectID": "lab.html#prospective-students",
+    "href": "lab.html#prospective-students",
+    "title": "Bayesian Statistics Lab",
+    "section": "Prospective Students",
+    "text": "Prospective Students"
+  },
+  {
+    "objectID": "lab.html#prospective-ph.d.-students",
+    "href": "lab.html#prospective-ph.d.-students",
+    "title": "Lab",
+    "section": "Prospective Ph.D. Students",
+    "text": "Prospective Ph.D. Students\nI am always looking for outstanding doctoral students to join the Quantitative Psychology program and work with me, unless otherwise noted on this page. I welcome applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. Application requirements and deadlines are available on the department’s graduate program page.\nProspective doctoral students are encouraged to contact me by email with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This is not a formal evaluation, but an opportunity for us to get to know each other. I reserve the right not to respond to emails that appear to be automatically generated by AI or that claim a fit with my work that is not evident from the interests described."
+  },
+  {
+    "objectID": "lab.html#prospective-undergraduate-students",
+    "href": "lab.html#prospective-undergraduate-students",
+    "title": "Lab",
+    "section": "Prospective Undergraduate Students",
+    "text": "Prospective Undergraduate Students\nI always welcome curious and highly motivated undergraduate students who are interested in gaining research experience in quantitative psychology. Priority will be given to students who meet the following criteria.\n\nIntent to pursue a Ph.D. in Psychology\n\nPreference will be given to students planning to apply to Ph.D. programs in Quantitative Psychology, Quantitative Methods, or related fields.\nStudents planning to pursue other areas of psychology are also welcome, with the understanding that projects in the lab mostly involve working with data.\n\nCoursework in methods and statistics\n\nStudents should have completed at least two of the following or equivalent courses, preferably with a grade of A: PSY 2003 (Understanding Statistics), PSY 3003 (Advanced Undergraduate Statistics), and PSY 3114 (Research Methods).\nUpper-level coursework, such as PSY 4023 (Measurement in Psychology) and PSY 4920 (Applied Bayesian Data Analysis), is strongly recommended but not required.\nHaving taken a course with me is a plus. If you have not, please tell me who taught your methods and statistics courses.\n\n\nInterested undergraduate students should contact me by email with the following materials.\n\nThe Ph.D. programs in psychology you plan to apply to and when you plan to apply\nAn unofficial transcript\nYour CV\nA one-page, double-spaced statement describing your motivation, coursework, and relevant experience\nA writing sample, if available (optional but encouraged)"
+  },
+  {
+    "objectID": "lab.html#how-to-contact-me",
+    "href": "lab.html#how-to-contact-me",
+    "title": "Bayesian Statistics Lab",
+    "section": "How to Contact Me",
+    "text": "How to Contact Me\nStudents whose research interests align with mine are encouraged to contact me by email. In your email, please include:\n\nA brief description of your research interests and how they relate to my work\nYour academic background, including any training in statistics and programming\nYour CV"
+  },
+  {
+    "objectID": "lab.html#bayesian-statistics-lab",
+    "href": "lab.html#bayesian-statistics-lab",
+    "title": "Lab",
+    "section": "",
+    "text": "The Bayesian Statistics Lab at the University of Oklahoma is at the forefront of developing, evaluating, and applying innovative Bayesian methods for complex social and behavioral data. Are you interested in working with me or joining the lab? This page provides information about opportunities for prospective students."
+  },
+  {
+    "objectID": "lab.html#ph.d.-students",
+    "href": "lab.html#ph.d.-students",
+    "title": "Bayesian Statistics Lab",
+    "section": "Ph.D. Students",
+    "text": "Ph.D. Students\nI am always looking for outstanding doctoral students to join the Quantitative Psychology program and work with me, unless otherwise noted on this page. I am particularly open to applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. Application requirements and deadlines are available on the department’s graduate program page.\nProspective students are encouraged to contact me by email with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This initial contact is not part of the formal admissions process, but it is an opportunity for us to get to know each other. I may not respond to emails that appear to be AI-generated or that claim a fit with my work that is not evident from the interests described."
+  },
+  {
+    "objectID": "lab.html#undergraduate-students",
+    "href": "lab.html#undergraduate-students",
+    "title": "Bayesian Statistics Lab",
+    "section": "Undergraduate Students",
+    "text": "Undergraduate Students\nI always welcome curious and highly motivated undergraduate students who are interested in gaining research experience in quantitative psychology. Priority will be given to students who meet the following criteria.\n\nIntent to pursue a Ph.D. in Psychology\n\nPreference will be given to students planning to apply to Ph.D. programs in Quantitative Psychology, Quantitative Methods, or related fields.\nStudents planning to pursue other areas of psychology are also welcome, with the understanding that projects in the lab mostly involve working with data.\n\nCoursework in methods and statistics\n\nStudents should have completed at least two of the following or equivalent courses, preferably with a grade of A: PSY 2003 (Understanding Statistics), PSY 3003 (Advanced Undergraduate Statistics), and PSY 3114 (Research Methods).\nUpper-level coursework, such as PSY 4023 (Measurement in Psychology) and PSY 4920 (Applied Bayesian Data Analysis), is strongly recommended but not required.\nHaving taken a course with me is a plus. If you have not, please tell me who taught your methods and statistics courses.\n\n\nInterested undergraduate students should contact me by email with the following materials.\n\nThe Ph.D. programs in psychology you plan to apply to and when you plan to apply\nAn unofficial transcript\nYour CV\nA one-page, double-spaced statement describing your motivation, coursework, and relevant experience\nA writing sample, if available (optional but encouraged)"
+  },
+  {
+    "objectID": "lab.html#doctoral-candidates",
+    "href": "lab.html#doctoral-candidates",
+    "title": "Bayesian Statistics Lab",
+    "section": "Doctoral Candidates",
+    "text": "Doctoral Candidates\nI am always looking for outstanding doctoral students to join the Quantitative Psychology program and work with me, unless otherwise noted on this page. I welcome applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. Application requirements and deadlines are available on the department’s graduate program page.\nProspective doctoral students are encouraged to contact me by email with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This is not a formal evaluation, but an opportunity for us to get to know each other. I reserve the right not to respond to emails that appear to be automatically generated by AI or that claim a fit with my work that is not evident from the interests described."
+  },
+  {
+    "objectID": "lab.html#undergraduate-ra",
+    "href": "lab.html#undergraduate-ra",
+    "title": "Bayesian Statistics Lab",
+    "section": "Undergraduate RA",
+    "text": "Undergraduate RA\nI always welcome curious and highly motivated undergraduate students who are interested in working as research assistants (RAs) and gaining research experience. RAs receive structured and individualized mentorship and develop skills in data analysis, programming, and advanced statistical modeling. Those who show strong commitment may have opportunities to present at conferences and contribute to further scholarly work. Priority will be given to students who meet the following criteria.\n\nIntent to pursue a Ph.D. in Psychology\n\nPreference will be given to students planning to apply to Ph.D. programs in Quantitative Psychology, Quantitative Methods, or related fields.\nStudents planning to pursue other areas of psychology will also be considered, although projects in the lab are mostly data-intensive.\n\nCoursework in methods and statistics\n\nStudents should have completed at least two of the following or equivalent courses, preferably with grades of A: PSY 2003 Understanding Statistics, PSY 3003 Advanced Undergraduate Statistics, and PSY 3114 Research Methods.\nUpper-level coursework, such as PSY 4023 Measurement in Psychology and PSY 4920 Applied Bayesian Data Analysis, is strongly recommended but not required.\nHaving taken one of my courses is a plus.\n\n\nInterested undergraduate students should contact me by email with the following materials.\n\nYour CV\nA one-page, single-spaced statement describing your motivation, your plans for Ph.D. study (which programs and when you plan to apply), your coursework in methods and statistics (including the instructors’ names), and any relevant experience\nAn unofficial transcript\nA writing sample (optional but encouraged)"
+  },
+  {
+    "objectID": "lab.html#ph.d.-candidates",
+    "href": "lab.html#ph.d.-candidates",
+    "title": "Bayesian Statistics Lab",
+    "section": "Ph.D. Candidates",
+    "text": "Ph.D. Candidates\nI am always looking for outstanding doctoral students to join the Quantitative Psychology program and work with me, unless otherwise noted on this page. I welcome applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. Application requirements and deadlines are available on the department’s graduate program page.\nProspective doctoral students are encouraged to contact me by email with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This is not a formal evaluation, but an opportunity for us to get to know each other. I reserve the right not to respond to emails that appear to be automatically generated by AI or that claim a fit with my work that is not evident from the interests described."
+  },
+  {
+    "objectID": "lab.html#ph.d.-researchers",
+    "href": "lab.html#ph.d.-researchers",
+    "title": "Bayesian Statistics Lab",
+    "section": "Ph.D. Researchers",
+    "text": "Ph.D. Researchers\nI am always looking for outstanding doctoral students to join the Quantitative Psychology program and work with me, unless otherwise noted on this page. I am particularly open to applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. Application requirements and deadlines are available on the department’s graduate program page.\nProspective students are encouraged to contact me by email with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This initial contact is not part of the formal admissions process, but it is an opportunity for us to get to know each other. I may not respond to emails that appear to be AI-generated or that claim a fit with my work that is not evident from the interests described."
+  },
+  {
+    "objectID": "lab.html#doctoral-students",
+    "href": "lab.html#doctoral-students",
+    "title": "Bayesian Statistics Lab",
+    "section": "Doctoral Students",
+    "text": "Doctoral Students\nI am always looking for outstanding students to pursue a Ph.D. in Quantitative Psychology and work with me, unless otherwise noted on this page. I am particularly open to applicants with interests in Bayesian statistics, structural equation modeling, and behavioral data science. As an advisor, I will train doctoral students to develop their own research programs and prepare for their desired careers.\nProspective students are encouraged to contact me by email with any questions. Please include your CV and a brief description of your research interests and how they relate to my work. This initial contact is not part of the formal admissions process, but it is an opportunity for us to get to know each other. I may not respond to emails that appear to be AI-generated or that claim a fit with my work that is not evident from the interests described. General application requirements and deadlines are available on the department’s graduate program page."
   }
 ]

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ihnwhiheo.github.io/articles.html</loc>
-    <lastmod>2026-12-24T17:42:07.487Z</lastmod>
+    <lastmod>2026-12-24T17:56:13.697Z</lastmod>
   </url>
   <url>
     <loc>https://ihnwhiheo.github.io/teaching.html</loc>
@@ -10,6 +10,10 @@
   </url>
   <url>
     <loc>https://ihnwhiheo.github.io/index.html</loc>
-    <lastmod>2026-10-18T05:38:01.132Z</lastmod>
+    <lastmod>2026-12-27T05:13:37.084Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ihnwhiheo.github.io/lab.html</loc>
+    <lastmod>2026-12-27T05:13:30.589Z</lastmod>
   </url>
 </urlset>
