@@ -2,7 +2,7 @@
 title: "Bayesian Statistics Lab"
 ---
 
-With its unique strengths, Bayesian statistics has become [increasingly prevalent in psychological research and is poised to grow further](https://doi.org/10.31234/osf.io/ck3js_v3). At the forefront of Bayesian innovation, we develop, evaluate, and apply cutting-edge Bayesian methods for complex social and behavioral data. Students who work with me use the Bayesian framework as a research engine to address a wide range of methodological issues. Are you interested in working with me or joining the lab? This page describes opportunities for prospective students to gain experience and start their research careers at the University of Oklahoma.
+With its unique strengths, [Bayesian statistics has become increasingly prevalent in psychological research and is poised to grow further](https://doi.org/10.31234/osf.io/ck3js_v3). At the forefront of Bayesian innovation, we develop, evaluate, and apply cutting-edge Bayesian methods for complex social and behavioral data. Students who work with me use the Bayesian framework as a research engine to address a wide range of methodological issues. Are you interested in working with me or joining the lab? This page describes opportunities for prospective students to gain experience and start their research careers at the University of Oklahoma.
 
 ## Doctoral Students
 
