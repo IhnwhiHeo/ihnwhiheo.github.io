@@ -197,3 +197,20 @@ mark.search-match {
 .content a {
   overflow-wrap: break-word;
 }
+
+/* === About page: colors for profile links === */
+.about-link[href$="CV_Current.pdf"] .about-link-text { color: #1c3f95; }
+.about-link .ai-google-scholar { color: #4285f4; }
+.about-link .fa-envelope { color: #d9952b; }
+.about-link .bi-linkedin { color: #0a66c2; }
+.about-link .ai-orcid { color: #a6ce39; }
+
+/* === About page: lab logo on its own row below the icons === */
+.about-entity .about-links .about-link[href$="lab.html"] {
+  flex-basis: 100%;
+  border: none !important;
+  padding: 0;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+.about-link[href$="lab.html"] img { width: 340px; max-width: 100%; }  /* same width as the photo */

@@ -21,6 +21,8 @@ about:
 #          url: https://twitter.com/epichrisis
         - text: "{{< ai orcid >}}"
           url: https://orcid.org/0000-0002-6123-3639
+        - text: '<img src="img/lab-wordmark.png" alt="Bayesian Statistics Lab">'
+          url: lab.html
 image: img/profile2.jpg
 ---
 
