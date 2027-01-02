@@ -214,3 +214,7 @@ mark.search-match {
   text-align: center;
 }
 .about-link[href$="lab.html"] img { width: 340px; max-width: 100%; }  /* same width as the photo */
+/* Stacked layout (<992px): lab logo matches the full width of the link buttons */
+@media (max-width: 991.98px) {
+  .about-link[href$="lab.html"] img { width: 100%; }
+}
